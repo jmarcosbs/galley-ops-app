@@ -36,7 +36,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     const logoutRef = useRef(logout);
     const redirectToLoginRef = useRef(redirectToLogin);
     const showNotificationRef = useRef(showNotification);
-    const refreshRetryTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+    const refreshRetryTimeoutRef = useRef<number | null>(null);
     const reconnectionNotifiedRef = useRef(false);
 
     useEffect(() => {
